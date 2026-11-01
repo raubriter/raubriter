@@ -13,3 +13,10 @@
 </a>
 
 <a href="https://embed-snowflake.torproject.org"><img src="https://embed-snowflake.torproject.org/assets/status-on.svg" width="32" /></a>
+
+<div align="right">
+  <img src="https://raw.githubusercontent.com/raubriter/mt/refs/heads/main/mt.svg" width="160">
+  <br><br>
+  <a href="https://raubriter.github.io/www-mt/?c=create"><img src="https://img.shields.io/badge/GENERATE-222222?style=for-the-badge&logoColor=white" alt="Generate"></a>
+  <a href="https://raubriter.github.io/www-mt/?c=check"><img src="https://img.shields.io/badge/CHECK-222222?style=for-the-badge&logoColor=white" alt="Check"></a>
+</div>
