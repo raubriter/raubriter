@@ -15,7 +15,7 @@
 <a href="https://embed-snowflake.torproject.org"><img src="https://embed-snowflake.torproject.org/assets/status-on.svg" width="32" /></a>
 
 <div align="right">
-  <img src="https://raw.githubusercontent.com/raubriter/mt/refs/heads/main/mt.svg" width="105">
+  <img src="https://raw.githubusercontent.com/raubriter/mt/refs/heads/main/mt.svg" width="85">
   <br>
   <a href="https://raubriter.github.io/www-mt/?c=create">create</a> | 
   <a href="https://raubriter.github.io/www-mt/?c=check">check</a>
