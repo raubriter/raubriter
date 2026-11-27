@@ -15,8 +15,5 @@
 <a href="https://embed-snowflake.torproject.org"><img src="https://embed-snowflake.torproject.org/assets/status-on.svg" width="32" /></a>
 
 <div align="right">
-  <img src="https://raw.githubusercontent.com/raubriter/mt/refs/heads/main/mt.svg" width="85">
-  <br>
-  <a href="https://raubriter.github.io/www-mt/?c=create">create</a> | 
-  <a href="https://raubriter.github.io/www-mt/?c=check">check</a>
+  <img width="140" alt="vCard Lattes" src="https://github.com/user-attachments/assets/06b2f291-a300-457e-8d9c-0303165befb2" />
 </div>
